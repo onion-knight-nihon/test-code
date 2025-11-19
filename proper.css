@@ -1,0 +1,40 @@
+li{
+    display:inline;
+    margin-left:15px;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+header{
+    text-align: center;
+   
+}
+
+article{
+    text-align: center;
+}
+
+.a{
+    color:white;
+    background-color:darkslategrey;
+    padding: 3px;
+}
+
+.s{
+    color:rgb(114, 161, 161);
+}
+
+.d{
+    color:white;
+   background-color:darkslategrey;
+    margin-top:0px;
+}
+main{
+    margin-bottom:0px;
+}
+
+.f{
+    margin:0px;
+}
